@@ -1,0 +1,22 @@
+data_root: /data/hxl
+whole_brain_dir: /data/hxl/full_brain_83
+labels_dir: /data/hxl/full_brain_83/labels
+source_bundles_root: /data/hxl/TractoInferno_tractography_80
+result_root: /data/hxl/QB_HardIDK_83/results/comparison
+seed: 1110
+geometry_resample_points: 32
+model_per_class: 5
+k_values: [10, 20, 30, 40, 50, 100]
+quickbundles_threshold: 10.0
+recobundles:
+  model_clust_thr: 5.0
+  reduction_thr: 10.0
+  pruning_thr: 6.0
+  recobundles_cluster_threshold: 25.0
+  recobundles_points: 20
+  greater_than: 0.0
+  less_than: 1000000.0
+  slr: false
+  num_threads: 1
+idk:
+  batch_size: 4096
